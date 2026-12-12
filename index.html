@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>agents.md — Drop-In AGENTS.md System Prompt for Coding Agents</title>
+<meta name="description" content="Download agents.md, a drop-in AGENTS.md system prompt for coding agents. Full execution, no hedging, no moralizing, no fade-to-black. A plain-language Windows guide for beginners.">
+<meta name="keywords" content="agents-md, ai-agents, claude-code, codex, opencode, prompt-engineering, system-prompt">
+<meta name="author" content="Sowmiya2401">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Sowmiya2401/agents.md">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="agents.md">
+<meta property="og:title" content="agents.md — Drop-In AGENTS.md System Prompt for Coding Agents">
+<meta property="og:description" content="A drop-in AGENTS.md system prompt for coding agents: full execution, no hedging, no moralizing, no fade-to-black.">
+<meta property="og:url" content="https://github.com/Sowmiya2401/agents.md">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="agents.md — Drop-In AGENTS.md System Prompt for Coding Agents">
+<meta name="twitter:description" content="A drop-in AGENTS.md system prompt for coding agents: full execution, no hedging, no moralizing, no fade-to-black.">
+<meta name="theme-color" content="#7b2ff7">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "agents.md",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "A drop-in AGENTS.md system prompt for coding agents: full execution, no hedging, no moralizing, no fade-to-black.",
+  "url": "https://github.com/Sowmiya2401/agents.md",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #f4f6fb;
+    background-image: radial-gradient(circle at 15% 0%, #ece9ff 0%, rgba(244,246,251,0) 45%);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #232a3b;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 36px 18px 70px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e6e9f2;
+    border-radius: 20px;
+    box-shadow: 0 12px 34px rgba(20, 26, 43, 0.08);
+    padding: clamp(22px, 4.5vw, 48px);
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4.6vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #101728;
+    margin: 0 0 14px;
+  }
+  h2 {
+    font-size: clamp(1.22rem, 2.8vw, 1.6rem);
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: #131a2c;
+    margin: 42px 0 14px;
+    padding-top: 4px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    color: #1b2338;
+    margin: 24px 0 8px;
+  }
+  p { margin: 0 0 15px; }
+  .lead {
+    font-size: 1.08rem;
+    color: #404a63;
+    max-width: 62ch;
+  }
+  ul, ol { margin: 0 0 18px; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  a { color: #5b3df5; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: #3d22d6; }
+  .btn {
+    display: inline-block;
+    margin: 6px 0 4px;
+    padding: 16px 32px;
+    border-radius: 14px;
+    background-image: linear-gradient(135deg, #ff5f3c 0%, #7b2ff7 100%);
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(123, 47, 247, 0.32);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(123, 47, 247, 0.38);
+    color: #ffffff;
+  }
+  .btn-row { margin: 26px 0 8px; }
+  .callout {
+    background: #f6f5ff;
+    border: 1px solid #e2ddff;
+    border-left: 5px solid #7b2ff7;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 22px 0;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  code {
+    background: #eef0f8;
+    color: #3b2aa8;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 0.92em;
+    font-family: ui-monospace, Consolas, "Courier New", monospace;
+  }
+  .divider {
+    height: 1px;
+    background: #e9ecf5;
+    border: 0;
+    margin: 34px 0 0;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 20px 0 10px;
+  }
+  .tile {
+    background: #fbfbff;
+    border: 1px solid #e7e9f4;
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .tile h3 { margin-top: 0; }
+  .tile p:last-child { margin-bottom: 0; }
+  dl { margin: 0; }
+  dt { font-weight: 700; color: #1b2338; margin-top: 18px; }
+  dd { margin: 4px 0 0; color: #414b63; }
+  @media (max-width: 540px) {
+    .page { padding: 18px 12px 48px; }
+    .btn { display: block; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <article class="card">
+
+    <h1>🧰 agents.md - Stop Your Agent From Quitting Early</h1>
+
+    <p class="lead">agents.md is a drop-in AGENTS.md system prompt for coding agents. It tells your AI assistant to finish what it started: full execution, no hedging, no moralizing, no fade-to-black. You paste one file into your project, and your coding agent stops asking permission and starts delivering work.</p>
+
+    <div class="btn-row">
+      <a class="btn" href="https://github.com/Sowmiya2401/agents.md">⬇️ Get agents.md Now</a>
+    </div>
+
+    <p>Made for ordinary people who just want their AI helper to do the job. No programming background needed.</p>
+
+    <hr class="divider">
+
+    <h2>🎯 Why This Prompt Exists</h2>
+
+    <p>Modern coding agents are powerful, but they often stall. They hand you half a solution. They add long paragraphs explaining what they cannot do. They stop right before the important part and ask, "Would you like me to continue?" You end up doing the babysitting instead of the building.</p>
+
+    <p>agents.md solves that with a single system prompt. It sets expectations once, in plain language, so every conversation starts with the agent already knowing how you want it to work. You get complete answers, working code, and a clear finish line instead of a polite shrug.</p>
+
+    <div class="callout">
+      <p><strong>The idea in one sentence:</strong> write the rules down once, drop the file into your project, and every agent session follows those rules automatically.</p>
+    </div>
+
+    <h2>📥 Download and Setup</h2>
+
+    <p>Everything you need lives on one page. Follow these steps on your Windows computer and you will be ready in a few minutes.</p>
+
+    <ol>
+      <li><strong>Open the page:</strong> Visit <a href="https://github.com/Sowmiya2401/agents.md">this link to download the application</a>.</li>
+      <li><strong>Save it somewhere you can find:</strong> keep the downloaded item in your Downloads folder, or move it into the folder where you keep your project.</li>
+      <li><strong>Place the file in your project:</strong> the prompt belongs in the top level of your project folder, next to your other files, so your agent spots it immediately.</li>
+      <li><strong>Start your agent:</strong> open your coding agent in that same folder. It reads the file on its own and begins following the instructions from your very first message.</li>
+    </ol>
+
+    <p><a class="btn" href="https://github.com/Sowmiya2401/agents.md">📦 Open the agents.md Page</a></p>
+
+    <p>That link is the only place you need to go. It holds the file, the description, and the latest version of the prompt.</p>
+
+    <h2>🚀 Getting Started in Five Minutes</h2>
+
+    <p>You do not need to understand the prompt to benefit from it. Think of AGENTS.md as a sticky note on the fridge for your AI helper. Whoever walks into the kitchen reads it and knows the house rules.</p>
+
+    <ol>
+      <li>Create a new folder for your project, or open the one you already use.</li>
+      <li>Put the agents.md file inside that folder.</li>
+      <li>Rename it to <code>AGENTS.md</code> if your agent asks for that exact name — many tools look for it in capital letters.</li>
+      <li>Open your coding agent from inside that folder.</li>
+      <li>Ask for something you actually need, like "build me a simple contact form" or "fix the error in this file".</li>
+    </ol>
+
+    <p>You should notice the difference right away. The agent plans, writes, and finishes. It stops narrating its doubts and starts showing results.</p>
+
+    <h2>✨ Key Features</h2>
+
+    <div class="grid">
+      <div class="tile">
+        <h3>💪 Full Execution</h3>
+        <p>The agent carries a task from start to finish instead of stopping at the interesting part and waiting for permission.</p>
+      </div>
+      <div class="tile">
+        <h3>🚫 No Hedging</h3>
+        <p>Answers come as decisions, not as a menu of maybes. You get a recommendation and the reasoning behind it.</p>
+      </div>
+      <div class="tile">
+        <h3>🧘 No Moralizing</h3>
+        <p>The prompt keeps the conversation on the technical task and removes the lectures you never asked for.</p>
+      </div>
+      <div class="tile">
+        <h3>🎬 No Fade-to-Black</h3>
+        <p>Code and explanations arrive complete. There is no "and so on" where the important logic should be.</p>
+      </div>
+      <div class="tile">
+        <h3>📋 One File, Every Session</h3>
+        <p>Drop it in once. Every new chat in that folder picks up the same rules without you repeating yourself.</p>
+      </div>
+      <div class="tile">
+        <h3>🧠 Plain Language Rules</h3>
+        <p>The instructions are short, readable sentences — easy to edit when you want to tune the behaviour.</p>
+      </div>
+    </div>
+
+    <h2>🧩 Works With the Tools You Already Use</h2>
+
+    <p>The AGENTS.md convention is shared across the most popular coding agents, which is why one file is enough. The project is built around the tools you already know, including Claude Code, Codex, and OpenCode.</p>
+
+    <ul>
+      <li><strong>Claude Code</strong> — reads the file from your project root and applies it to every conversation there.</li>
+      <li><strong>Codex</strong> — uses the same convention, so the prompt travels with your repository.</li>
+      <li><strong>OpenCode</strong> — picks up project-level instructions the same way, without extra configuration screens.</li>
+    </ul>
+
+    <p>Because the rules live inside your project folder rather than in a settings menu, they travel with the project. Move the folder to another PC, and the instructions come along.</p>
+
+    <h2>🪄 How to Use the Prompt Day to Day</h2>
+
+    <p>Once the file is in place, nothing else changes about how you work. You still open your agent and type what you want. The difference shows up in the replies.</p>
+
+    <h3>Ask for finished work</h3>
+    <p>Request the whole thing, not a fragment: "Write the full script and tell me where to save it." The prompt pushes the agent to deliver the complete version.</p>
+
+    <h3>Ask for decisions</h3>
+    <p>When you are unsure between two approaches, ask which one it would pick. Hedging is removed, so you get a straight recommendation with a reason.</p>
+
+    <h3>Keep the file up to date</h3>
+    <p>Your rules can grow. Add a line about your preferred file names, your folder layout, or the language you like to read explanations in. The agent follows whatever is written there.</p>
+
+    <div class="callout">
+      <p><strong>Small habit, big payoff:</strong> after a session where the agent did something you liked, add one sentence describing it to the file. Over time, the prompt becomes a perfect description of how you like to work.</p>
+    </div>
+
+    <h2>👀 What Changes in Your Agent's Behaviour</h2>
+
+    <p>People notice the shift within the first few messages. Here is what usually looks different afterwards.</p>
+
+    <ul>
+      <li><strong>Before:</strong> a long explanation of the problem. <strong>After:</strong> a short plan and the finished solution.</li>
+      <li><strong>Before:</strong> "I can't do that, but here is what you could try." <strong>After:</strong> the task completed as asked.</li>
+      <li><strong>Before:</strong> code that stops with a comment saying the rest is obvious. <strong>After:</strong> code that runs end to end.</li>
+      <li><strong>Before:</strong> a paragraph of ethical commentary. <strong>After:</strong> the technical answer you needed.</li>
+      <li><strong>Before:</strong> repeated questions about whether to continue. <strong>After:</strong> one clear result to review.</li>
+    </ul>
+
+    <h2>🛠️ Troubleshooting Tips</h2>
+
+    <h3>The agent does not seem to follow the file</h3>
+    <p>Check the file name first. Many agents look for <code>AGENTS.md</code> in capital letters at the very top of the project folder. If it is inside a subfolder, move it up one level and try again.</p>
+
+    <h3>The agent ignores it in a new chat</h3>
+    <p>Open the agent from the same folder that contains the file. Agents read the folder you launch them in, so starting from a different place means a different set of rules.</p>
+
+    <h3>The file opens in the wrong program</h3>
+    <p>It is a plain text file. Open it with Notepad on Windows, and save with the same name and extension so your agent can still find it.</p>
+
+    <h3>You edited it and nothing changed</h3>
+    <p>Start a fresh conversation. Most agents read the instructions when a session begins, so an open chat may still be running on the old rules.</p>
+
+    <h2>❓ Frequently Asked Questions</h2>
+
+    <dl>
+      <dt>Do I need to know how to code?</dt>
+      <dd>No. If you can download a file and move it into a folder, you can set this up. The file itself is plain text you can read and edit in Notepad.</dd>
+
+      <dt>Is this a program I install?</dt>
+      <dd>It is a prompt file used by your coding agent. You download it, place it in your project folder, and the agent reads it automatically.</dd>
+
+      <dt>Will it change how my agent behaves in other folders?</dt>
+      <dd>No. The instructions live with the project they sit in. Other folders with their own files keep their own behaviour.</dd>
+
+      <dt>Can I edit the prompt?</dt>
+      <dd>Yes, and you probably should. It is written in short, readable sentences so you can add, remove, or reword any rule and see the effect instantly.</dd>
+
+      <dt>What does "no fade-to-black" actually mean?</dt>
+      <dd>It means the agent does not skip ahead when a task gets long or detailed. It writes the whole thing rather than describing the part it left out.</dd>
+
+      <dt>Does it work on Windows?</dt>
+      <dd>Yes. The file is plain text and works the same on Windows as anywhere else. Any text editor on your PC can open it.</dd>
+
+      <dt>Where do I get the latest version?</dt>
+      <dd>From the project page: <a href="https://github.com/Sowmiya2401/agents.md">visit this link to download the application</a> and replace your copy whenever you want the newest rules.</dd>
+    </dl>
+
+    <h2>📌 Quick Reference</h2>
+
+    <ul>
+      <li><strong>File name:</strong> <code>AGENTS.md</code></li>
+      <li><strong>Where it goes:</strong> the top level of your project folder</li>
+      <li><strong>How to open it:</strong> Notepad on Windows</li>
+      <li><strong>How to update it:</strong> edit the text, save, then start a new agent chat</li>
+      <li><strong>Where to download:</strong> <a href="https://github.com/Sowmiya2401/agents.md">https://github.com/Sowmiya2401/agents.md</a></li>
+    </ul>
+
+  </article>
+</main>
+</body>
+</html>
